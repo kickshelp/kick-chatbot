@@ -2,6 +2,10 @@
 
 A Chrome extension that automates chat engagement on [Kick.com](https://kick.com). Monitor multiple streamers, auto-open tabs when they go live, and participate in chat with parrot mode, W-spam detection, random emotes, and canned phrases.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f9b9bd57-b986-45e6-ae68-ffdbbdb8325f" alt="image">
+</p>
+
 ---
 
 ## Features
